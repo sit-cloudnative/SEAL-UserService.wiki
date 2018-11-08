@@ -7,7 +7,7 @@
 | Method |   GET   |
 | Route  |    /    |
 | Input  |    -    |
-| Output |``` [{ id : Long, password : String, firstname : String, lastname : String, image : String, created_at : String, updated_at : String }] ```|
+| Output |``` [{ id : Long, password : String, firstname : String, lastname : String, department : String, faculty : String, year : Integer, image : String, created_at : String, updated_at : String }] ```|
 
 **prefix :** ``` /user/signin ```
 
