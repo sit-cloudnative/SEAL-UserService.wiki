@@ -9,15 +9,6 @@
 | Input  |    -    |
 | Output |``` [{ id : Long, password : String, firstname : String, lastname : String, department : String, faculty : String, year : int, image : String, created_at : String, updated_at : String }] ```|
 
-**prefix :** ``` /user ```
-
-| Label  |  Value  |
-|--------|---------|
-| Method |   POST   |
-| Route  |    /signin    |
-| Input  |    Body : ``` { id : Long, password : String } ```    |
-| Output |    ``` Boolean ```    |
-
 ## Database of user service
 Table Name: user
 
